@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --accent: #80634D; --accent-ink: #ffffff; }
+html, body, #root { min-height: 100%; }
+body { font-feature-settings: "cv02", "cv03", "cv04", "cv11"; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
